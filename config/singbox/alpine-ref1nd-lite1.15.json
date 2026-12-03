@@ -161,8 +161,8 @@
       "secret": "",
       "dashboard": {
         "enabled": true,
-        "path": "/etc/sing-box/dashboard",
-        "download_url": "https://gh-proxy.com/https://github.com/SagerNet/sing-box-dashboard/archive/refs/heads/gh-pages.zip"
+        "path": "/etc/sing-box/zashboard",
+        "download_url": "https://gh-proxy.com/https://github.com/Zephyruso/zashboard/releases/download/v3.22.0/dist.zip"
       }
     }
   ],
