@@ -169,6 +169,7 @@
     }
   ],
   "experimental": {
+    "urltest_unified_delay": true,
     "cache_file": {
       "enabled": true,
       "path": "/etc/sing-box/cache.db",
